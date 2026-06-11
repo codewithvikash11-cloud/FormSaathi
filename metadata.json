@@ -1,0 +1,6 @@
+{
+  "name": "FormSaathi",
+  "description": "India's most premium Government Job Ecosystem. Featuring full glassmorphism, CRED-style animations, Groww-style data, DigiLocker trust, and a smart interactive mobile simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
